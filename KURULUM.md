@@ -23,7 +23,7 @@ Hangi yolu seçmeli? Emin değilseniz **Yol A (Docker)**: Python ve PostgreSQL k
 ## Windows'ta GitHub'dan indirmek
 
 1. [Git for Windows](https://git-scm.com/download/win) kurun.
-2. PowerShell açıp şunları yazın (depo gizli olduğu için açılan pencerede GitHub hesabınızla giriş yapın):
+2. PowerShell açıp şunları yazın:
 
 ```powershell
 cd $HOME\Desktop
