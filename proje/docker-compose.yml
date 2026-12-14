@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: belge
+      POSTGRES_PASSWORD: belge      # yalnızca yerel kullanım içindir
+      POSTGRES_DB: belge
+    ports:
+      - "127.0.0.1:5433:5432"       # Docker dışından erişim 5433 portundan
+    volumes:
+      - veritabani:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U belge -d belge"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+
+  uygulama:
+    build: .
+    environment:
+      DATABASE_URL: postgresql://belge:belge@db:5432/belge
+    ports:
+      - "127.0.0.1:8000:8000"       # yalnızca bu bilgisayardan erişilir
+    volumes:
+      - model-onbellek:/model-onbellek
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  veritabani:
+  model-onbellek:

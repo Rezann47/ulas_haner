@@ -1,0 +1,3643 @@
+{
+  "corpus_size": 2070,
+  "query_count": 56,
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "embedding_seconds": 10.3,
+  "index_seconds": 0.21,
+  "quality": {
+    "anahtar": {
+      "anahtar": {
+        "p5": 0.921,
+        "p10": 0.804,
+        "mrr": 0.971,
+        "ndcg10": 0.847
+      },
+      "anlamsal": {
+        "p5": 0.271,
+        "p10": 0.25,
+        "mrr": 0.318,
+        "ndcg10": 0.251
+      },
+      "tumu": {
+        "p5": 0.596,
+        "p10": 0.527,
+        "mrr": 0.645,
+        "ndcg10": 0.549
+      }
+    },
+    "bm25": {
+      "anahtar": {
+        "p5": 0.879,
+        "p10": 0.861,
+        "mrr": 0.909,
+        "ndcg10": 0.866
+      },
+      "anlamsal": {
+        "p5": 0.35,
+        "p10": 0.339,
+        "mrr": 0.432,
+        "ndcg10": 0.345
+      },
+      "tumu": {
+        "p5": 0.614,
+        "p10": 0.6,
+        "mrr": 0.671,
+        "ndcg10": 0.606
+      }
+    },
+    "tfidf": {
+      "anahtar": {
+        "p5": 0.879,
+        "p10": 0.871,
+        "mrr": 0.905,
+        "ndcg10": 0.875
+      },
+      "anlamsal": {
+        "p5": 0.364,
+        "p10": 0.368,
+        "mrr": 0.405,
+        "ndcg10": 0.363
+      },
+      "tumu": {
+        "p5": 0.621,
+        "p10": 0.62,
+        "mrr": 0.655,
+        "ndcg10": 0.619
+      }
+    },
+    "lsa": {
+      "anahtar": {
+        "p5": 0.864,
+        "p10": 0.864,
+        "mrr": 0.923,
+        "ndcg10": 0.871
+      },
+      "anlamsal": {
+        "p5": 0.4,
+        "p10": 0.396,
+        "mrr": 0.481,
+        "ndcg10": 0.406
+      },
+      "tumu": {
+        "p5": 0.632,
+        "p10": 0.63,
+        "mrr": 0.702,
+        "ndcg10": 0.638
+      }
+    },
+    "anlamsal": {
+      "anahtar": {
+        "p5": 0.986,
+        "p10": 0.968,
+        "mrr": 0.976,
+        "ndcg10": 0.969
+      },
+      "anlamsal": {
+        "p5": 0.514,
+        "p10": 0.475,
+        "mrr": 0.635,
+        "ndcg10": 0.486
+      },
+      "tumu": {
+        "p5": 0.75,
+        "p10": 0.721,
+        "mrr": 0.805,
+        "ndcg10": 0.728
+      }
+    },
+    "hibrit": {
+      "anahtar": {
+        "p5": 0.979,
+        "p10": 0.968,
+        "mrr": 1.0,
+        "ndcg10": 0.974
+      },
+      "anlamsal": {
+        "p5": 0.486,
+        "p10": 0.461,
+        "mrr": 0.571,
+        "ndcg10": 0.468
+      },
+      "tumu": {
+        "p5": 0.732,
+        "p10": 0.714,
+        "mrr": 0.785,
+        "ndcg10": 0.721
+      }
+    }
+  },
+  "latency": {
+    "anahtar": {
+      "median_ms": 1.27,
+      "p95_ms": 5.12
+    },
+    "bm25": {
+      "median_ms": 0.07,
+      "p95_ms": 0.08
+    },
+    "tfidf": {
+      "median_ms": 0.27,
+      "p95_ms": 0.29
+    },
+    "lsa": {
+      "median_ms": 0.46,
+      "p95_ms": 0.47
+    },
+    "anlamsal": {
+      "median_ms": 4.91,
+      "p95_ms": 5.54
+    },
+    "hibrit": {
+      "median_ms": 5.15,
+      "p95_ms": 5.49
+    }
+  },
+  "scaling": [
+    {
+      "size": 500,
+      "latency": {
+        "anahtar": {
+          "median_ms": 0.42,
+          "p95_ms": 1.41
+        },
+        "bm25": {
+          "median_ms": 0.07,
+          "p95_ms": 0.08
+        },
+        "tfidf": {
+          "median_ms": 0.22,
+          "p95_ms": 0.23
+        },
+        "lsa": {
+          "median_ms": 0.32,
+          "p95_ms": 0.33
+        },
+        "anlamsal": {
+          "median_ms": 4.84,
+          "p95_ms": 5.14
+        },
+        "hibrit": {
+          "median_ms": 5.04,
+          "p95_ms": 5.4
+        }
+      }
+    },
+    {
+      "size": 2000,
+      "latency": {
+        "anahtar": {
+          "median_ms": 1.16,
+          "p95_ms": 4.67
+        },
+        "bm25": {
+          "median_ms": 0.07,
+          "p95_ms": 0.09
+        },
+        "tfidf": {
+          "median_ms": 0.28,
+          "p95_ms": 0.31
+        },
+        "lsa": {
+          "median_ms": 0.46,
+          "p95_ms": 0.47
+        },
+        "anlamsal": {
+          "median_ms": 4.91,
+          "p95_ms": 5.19
+        },
+        "hibrit": {
+          "median_ms": 5.14,
+          "p95_ms": 5.56
+        }
+      }
+    },
+    {
+      "size": 5000,
+      "latency": {
+        "anahtar": {
+          "median_ms": 2.72,
+          "p95_ms": 11.27
+        },
+        "bm25": {
+          "median_ms": 0.08,
+          "p95_ms": 0.11
+        },
+        "tfidf": {
+          "median_ms": 0.38,
+          "p95_ms": 0.43
+        },
+        "lsa": {
+          "median_ms": 0.58,
+          "p95_ms": 0.6
+        },
+        "anlamsal": {
+          "median_ms": 5.06,
+          "p95_ms": 5.75
+        },
+        "hibrit": {
+          "median_ms": 5.31,
+          "p95_ms": 5.62
+        }
+      }
+    },
+    {
+      "size": 10000,
+      "latency": {
+        "anahtar": {
+          "median_ms": 5.2,
+          "p95_ms": 22.79
+        },
+        "bm25": {
+          "median_ms": 0.1,
+          "p95_ms": 0.15
+        },
+        "tfidf": {
+          "median_ms": 0.54,
+          "p95_ms": 0.63
+        },
+        "lsa": {
+          "median_ms": 0.93,
+          "p95_ms": 1.0
+        },
+        "anlamsal": {
+          "median_ms": 5.21,
+          "p95_ms": 5.56
+        },
+        "hibrit": {
+          "median_ms": 5.48,
+          "p95_ms": 6.04
+        }
+      }
+    }
+  ],
+  "labels": {
+    "anahtar": "Anahtar kelime (PostgreSQL)",
+    "bm25": "BM25",
+    "tfidf": "TF-IDF",
+    "lsa": "LSA",
+    "anlamsal": "Anlamsal (e5)",
+    "hibrit": "Hibrit (BM25+e5)"
+  },
+  "per_query": [
+    {
+      "subtopic": "sinav_notu",
+      "type": "anahtar",
+      "query": "sınav kağıdı notuma itiraz",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sinav_notu",
+      "type": "anahtar",
+      "query": "sınav kağıdı notuma itiraz",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sinav_notu",
+      "type": "anahtar",
+      "query": "sınav kağıdı notuma itiraz",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sinav_notu",
+      "type": "anahtar",
+      "query": "sınav kağıdı notuma itiraz",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sinav_notu",
+      "type": "anahtar",
+      "query": "sınav kağıdı notuma itiraz",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8482378089219645
+    },
+    {
+      "subtopic": "sinav_notu",
+      "type": "anahtar",
+      "query": "sınav kağıdı notuma itiraz",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sinav_notu",
+      "type": "anlamsal",
+      "query": "imtihanda hak ettiğimden az puan verilmiş, tekrar bakılsın",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "sinav_notu",
+      "type": "anlamsal",
+      "query": "imtihanda hak ettiğimden az puan verilmiş, tekrar bakılsın",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "sinav_notu",
+      "type": "anlamsal",
+      "query": "imtihanda hak ettiğimden az puan verilmiş, tekrar bakılsın",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "sinav_notu",
+      "type": "anlamsal",
+      "query": "imtihanda hak ettiğimden az puan verilmiş, tekrar bakılsın",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "sinav_notu",
+      "type": "anlamsal",
+      "query": "imtihanda hak ettiğimden az puan verilmiş, tekrar bakılsın",
+      "method": "anlamsal",
+      "p5": 0.4,
+      "p10": 0.3,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.25880978898961277
+    },
+    {
+      "subtopic": "sinav_notu",
+      "type": "anlamsal",
+      "query": "imtihanda hak ettiğimden az puan verilmiş, tekrar bakılsın",
+      "method": "hibrit",
+      "p5": 0.0,
+      "p10": 0.1,
+      "mrr": 0.125,
+      "ndcg10": 0.06943122193677727
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anahtar",
+      "query": "proje ödev notu",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anahtar",
+      "query": "proje ödev notu",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anahtar",
+      "query": "proje ödev notu",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anahtar",
+      "query": "proje ödev notu",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anahtar",
+      "query": "proje ödev notu",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anahtar",
+      "query": "proje ödev notu",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anlamsal",
+      "query": "teslim ettiğim çalışmanın değerlendirmesi adil değil",
+      "method": "anahtar",
+      "p5": 0.4,
+      "p10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.40414048110870887
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anlamsal",
+      "query": "teslim ettiğim çalışmanın değerlendirmesi adil değil",
+      "method": "bm25",
+      "p5": 0.2,
+      "p10": 0.1,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.11004588314904008
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anlamsal",
+      "query": "teslim ettiğim çalışmanın değerlendirmesi adil değil",
+      "method": "tfidf",
+      "p5": 0.4,
+      "p10": 0.3,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.28323251649726616
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anlamsal",
+      "query": "teslim ettiğim çalışmanın değerlendirmesi adil değil",
+      "method": "lsa",
+      "p5": 0.2,
+      "p10": 0.4,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.3254288624260272
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anlamsal",
+      "query": "teslim ettiğim çalışmanın değerlendirmesi adil değil",
+      "method": "anlamsal",
+      "p5": 0.4,
+      "p10": 0.3,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.2685529228900211
+    },
+    {
+      "subtopic": "odev_proje_notu",
+      "type": "anlamsal",
+      "query": "teslim ettiğim çalışmanın değerlendirmesi adil değil",
+      "method": "hibrit",
+      "p5": 0.2,
+      "p10": 0.2,
+      "mrr": 0.25,
+      "ndcg10": 0.1584091525685025
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anahtar",
+      "query": "harf notu yanlış hesaplanmış",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anahtar",
+      "query": "harf notu yanlış hesaplanmış",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anahtar",
+      "query": "harf notu yanlış hesaplanmış",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anahtar",
+      "query": "harf notu yanlış hesaplanmış",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anahtar",
+      "query": "harf notu yanlış hesaplanmış",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anahtar",
+      "query": "harf notu yanlış hesaplanmış",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anlamsal",
+      "query": "karnemde kaldı görünüyor ama ortalamam yeterliydi",
+      "method": "anahtar",
+      "p5": 0.6,
+      "p10": 0.6,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.4892835987503298
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anlamsal",
+      "query": "karnemde kaldı görünüyor ama ortalamam yeterliydi",
+      "method": "bm25",
+      "p5": 0.8,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.7529694065526481
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anlamsal",
+      "query": "karnemde kaldı görünüyor ama ortalamam yeterliydi",
+      "method": "tfidf",
+      "p5": 0.4,
+      "p10": 0.5,
+      "mrr": 0.25,
+      "ndcg10": 0.3863474142462608
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anlamsal",
+      "query": "karnemde kaldı görünüyor ama ortalamam yeterliydi",
+      "method": "lsa",
+      "p5": 0.6,
+      "p10": 0.6,
+      "mrr": 1.0,
+      "ndcg10": 0.6901935063354874
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anlamsal",
+      "query": "karnemde kaldı görünüyor ama ortalamam yeterliydi",
+      "method": "anlamsal",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "harf_notu",
+      "type": "anlamsal",
+      "query": "karnemde kaldı görünüyor ama ortalamam yeterliydi",
+      "method": "hibrit",
+      "p5": 0.0,
+      "p10": 0.1,
+      "mrr": 0.14285714285714285,
+      "ndcg10": 0.07336392209936005
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anahtar",
+      "query": "sağlık raporu mazeret sınavı",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anahtar",
+      "query": "sağlık raporu mazeret sınavı",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anahtar",
+      "query": "sağlık raporu mazeret sınavı",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anahtar",
+      "query": "sağlık raporu mazeret sınavı",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anahtar",
+      "query": "sağlık raporu mazeret sınavı",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anahtar",
+      "query": "sağlık raporu mazeret sınavı",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anlamsal",
+      "query": "hasta olduğum için imtihana gidemedim",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anlamsal",
+      "query": "hasta olduğum için imtihana gidemedim",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anlamsal",
+      "query": "hasta olduğum için imtihana gidemedim",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anlamsal",
+      "query": "hasta olduğum için imtihana gidemedim",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anlamsal",
+      "query": "hasta olduğum için imtihana gidemedim",
+      "method": "anlamsal",
+      "p5": 0.2,
+      "p10": 0.4,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.3093521167391581
+    },
+    {
+      "subtopic": "saglik_raporu",
+      "type": "anlamsal",
+      "query": "hasta olduğum için imtihana gidemedim",
+      "method": "hibrit",
+      "p5": 0.2,
+      "p10": 0.4,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.3093521167391581
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anahtar",
+      "query": "vefat cenaze sınava katılamadım",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 0.5,
+      "mrr": 1.0,
+      "ndcg10": 0.6489315753318465
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anahtar",
+      "query": "vefat cenaze sınava katılamadım",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anahtar",
+      "query": "vefat cenaze sınava katılamadım",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anahtar",
+      "query": "vefat cenaze sınava katılamadım",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anahtar",
+      "query": "vefat cenaze sınava katılamadım",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anahtar",
+      "query": "vefat cenaze sınava katılamadım",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anlamsal",
+      "query": "yakınımı kaybettim ve sınavı kaçırdım",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.1,
+      "mrr": 0.125,
+      "ndcg10": 0.06943122193677727
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anlamsal",
+      "query": "yakınımı kaybettim ve sınavı kaçırdım",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anlamsal",
+      "query": "yakınımı kaybettim ve sınavı kaçırdım",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9363792118010481
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anlamsal",
+      "query": "yakınımı kaybettim ve sınavı kaçırdım",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anlamsal",
+      "query": "yakınımı kaybettim ve sınavı kaçırdım",
+      "method": "anlamsal",
+      "p5": 0.8,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.7948833326720564
+    },
+    {
+      "subtopic": "vefat_ailevi",
+      "type": "anlamsal",
+      "query": "yakınımı kaybettim ve sınavı kaçırdım",
+      "method": "hibrit",
+      "p5": 0.8,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8165901947515999
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anahtar",
+      "query": "sınav saati çakışması",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anahtar",
+      "query": "sınav saati çakışması",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anahtar",
+      "query": "sınav saati çakışması",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anahtar",
+      "query": "sınav saati çakışması",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anahtar",
+      "query": "sınav saati çakışması",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anahtar",
+      "query": "sınav saati çakışması",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anlamsal",
+      "query": "aynı anda iki yerde olmam gerekiyor",
+      "method": "anahtar",
+      "p5": 0.4,
+      "p10": 0.5,
+      "mrr": 0.5,
+      "ndcg10": 0.44903378752009243
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anlamsal",
+      "query": "aynı anda iki yerde olmam gerekiyor",
+      "method": "bm25",
+      "p5": 0.4,
+      "p10": 0.4,
+      "mrr": 0.5,
+      "ndcg10": 0.3596910069063418
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anlamsal",
+      "query": "aynı anda iki yerde olmam gerekiyor",
+      "method": "tfidf",
+      "p5": 0.4,
+      "p10": 0.5,
+      "mrr": 0.5,
+      "ndcg10": 0.4521472607752954
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anlamsal",
+      "query": "aynı anda iki yerde olmam gerekiyor",
+      "method": "lsa",
+      "p5": 0.4,
+      "p10": 0.4,
+      "mrr": 0.5,
+      "ndcg10": 0.363525819896446
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anlamsal",
+      "query": "aynı anda iki yerde olmam gerekiyor",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.933745776545611
+    },
+    {
+      "subtopic": "sinav_cakismasi",
+      "type": "anlamsal",
+      "query": "aynı anda iki yerde olmam gerekiyor",
+      "method": "hibrit",
+      "p5": 0.8,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.914856882358379
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anahtar",
+      "query": "ders ekleme kontenjan kayıt",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anahtar",
+      "query": "ders ekleme kontenjan kayıt",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anahtar",
+      "query": "ders ekleme kontenjan kayıt",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anahtar",
+      "query": "ders ekleme kontenjan kayıt",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anahtar",
+      "query": "ders ekleme kontenjan kayıt",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anahtar",
+      "query": "ders ekleme kontenjan kayıt",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anlamsal",
+      "query": "istediğim seçmeliyi listeme yazdıramadım",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anlamsal",
+      "query": "istediğim seçmeliyi listeme yazdıramadım",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anlamsal",
+      "query": "istediğim seçmeliyi listeme yazdıramadım",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.1,
+      "mrr": 0.1,
+      "ndcg10": 0.06362078819895171
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anlamsal",
+      "query": "istediğim seçmeliyi listeme yazdıramadım",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anlamsal",
+      "query": "istediğim seçmeliyi listeme yazdıramadım",
+      "method": "anlamsal",
+      "p5": 0.6,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.7951657524814091
+    },
+    {
+      "subtopic": "ders_ekle_birak",
+      "type": "anlamsal",
+      "query": "istediğim seçmeliyi listeme yazdıramadım",
+      "method": "hibrit",
+      "p5": 0.8,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.7600791051976191
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anahtar",
+      "query": "kayıt dondurma izin",
+      "method": "anahtar",
+      "p5": 0.8,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.7791714369672127
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anahtar",
+      "query": "kayıt dondurma izin",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8572048559638626
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anahtar",
+      "query": "kayıt dondurma izin",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9363792118010481
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anahtar",
+      "query": "kayıt dondurma izin",
+      "method": "lsa",
+      "p5": 0.6,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.7951657524814091
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anahtar",
+      "query": "kayıt dondurma izin",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anahtar",
+      "query": "kayıt dondurma izin",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anlamsal",
+      "query": "okulu bir süreliğine bırakmak istiyorum",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9305687780632227
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anlamsal",
+      "query": "okulu bir süreliğine bırakmak istiyorum",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anlamsal",
+      "query": "okulu bir süreliğine bırakmak istiyorum",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anlamsal",
+      "query": "okulu bir süreliğine bırakmak istiyorum",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anlamsal",
+      "query": "okulu bir süreliğine bırakmak istiyorum",
+      "method": "anlamsal",
+      "p5": 0.6,
+      "p10": 0.6,
+      "mrr": 1.0,
+      "ndcg10": 0.6306637463657283
+    },
+    {
+      "subtopic": "kayit_dondurma",
+      "type": "anlamsal",
+      "query": "okulu bir süreliğine bırakmak istiyorum",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.933745776545611
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anahtar",
+      "query": "ders muafiyeti intibak",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anahtar",
+      "query": "ders muafiyeti intibak",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anahtar",
+      "query": "ders muafiyeti intibak",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anahtar",
+      "query": "ders muafiyeti intibak",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anahtar",
+      "query": "ders muafiyeti intibak",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8579809428223729
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anahtar",
+      "query": "ders muafiyeti intibak",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anlamsal",
+      "query": "önceden geçtiğim konuları bir daha okumayayım",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anlamsal",
+      "query": "önceden geçtiğim konuları bir daha okumayayım",
+      "method": "bm25",
+      "p5": 0.4,
+      "p10": 0.6,
+      "mrr": 1.0,
+      "ndcg10": 0.6464018466408363
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anlamsal",
+      "query": "önceden geçtiğim konuları bir daha okumayayım",
+      "method": "tfidf",
+      "p5": 0.8,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.7471589728148226
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anlamsal",
+      "query": "önceden geçtiğim konuları bir daha okumayayım",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anlamsal",
+      "query": "önceden geçtiğim konuları bir daha okumayayım",
+      "method": "anlamsal",
+      "p5": 0.2,
+      "p10": 0.2,
+      "mrr": 1.0,
+      "ndcg10": 0.2934556883974402
+    },
+    {
+      "subtopic": "ders_muafiyeti",
+      "type": "anlamsal",
+      "query": "önceden geçtiğim konuları bir daha okumayayım",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.7935840677649109
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anahtar",
+      "query": "burs başvurusu gelir",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anahtar",
+      "query": "burs başvurusu gelir",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anahtar",
+      "query": "burs başvurusu gelir",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anahtar",
+      "query": "burs başvurusu gelir",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anahtar",
+      "query": "burs başvurusu gelir",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anahtar",
+      "query": "burs başvurusu gelir",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anlamsal",
+      "query": "okumak için parasal yardıma muhtacım",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anlamsal",
+      "query": "okumak için parasal yardıma muhtacım",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anlamsal",
+      "query": "okumak için parasal yardıma muhtacım",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anlamsal",
+      "query": "okumak için parasal yardıma muhtacım",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anlamsal",
+      "query": "okumak için parasal yardıma muhtacım",
+      "method": "anlamsal",
+      "p5": 0.2,
+      "p10": 0.2,
+      "mrr": 0.2,
+      "ndcg10": 0.15139734109601002
+    },
+    {
+      "subtopic": "burs_basvurusu",
+      "type": "anlamsal",
+      "query": "okumak için parasal yardıma muhtacım",
+      "method": "hibrit",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anahtar",
+      "query": "harç ücreti iade dekont",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anahtar",
+      "query": "harç ücreti iade dekont",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anahtar",
+      "query": "harç ücreti iade dekont",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anahtar",
+      "query": "harç ücreti iade dekont",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anahtar",
+      "query": "harç ücreti iade dekont",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anahtar",
+      "query": "harç ücreti iade dekont",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anlamsal",
+      "query": "fazladan ödediğim parayı geri istiyorum",
+      "method": "anahtar",
+      "p5": 0.8,
+      "p10": 0.6,
+      "mrr": 1.0,
+      "ndcg10": 0.6816808362189437
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anlamsal",
+      "query": "fazladan ödediğim parayı geri istiyorum",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.7967610662472991
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anlamsal",
+      "query": "fazladan ödediğim parayı geri istiyorum",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9266360779006398
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anlamsal",
+      "query": "fazladan ödediğim parayı geri istiyorum",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8669479898642709
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anlamsal",
+      "query": "fazladan ödediğim parayı geri istiyorum",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8579809428223729
+    },
+    {
+      "subtopic": "harc_iadesi",
+      "type": "anlamsal",
+      "query": "fazladan ödediğim parayı geri istiyorum",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anahtar",
+      "query": "kısmi zamanlı çalışma yemek bursu",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anahtar",
+      "query": "kısmi zamanlı çalışma yemek bursu",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anahtar",
+      "query": "kısmi zamanlı çalışma yemek bursu",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anahtar",
+      "query": "kısmi zamanlı çalışma yemek bursu",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anahtar",
+      "query": "kısmi zamanlı çalışma yemek bursu",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anahtar",
+      "query": "kısmi zamanlı çalışma yemek bursu",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anlamsal",
+      "query": "kampüste iş bulup para kazanmak",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anlamsal",
+      "query": "kampüste iş bulup para kazanmak",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anlamsal",
+      "query": "kampüste iş bulup para kazanmak",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anlamsal",
+      "query": "kampüste iş bulup para kazanmak",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anlamsal",
+      "query": "kampüste iş bulup para kazanmak",
+      "method": "anlamsal",
+      "p5": 0.2,
+      "p10": 0.4,
+      "mrr": 0.2,
+      "ndcg10": 0.29155904987671005
+    },
+    {
+      "subtopic": "kismi_zamanli",
+      "type": "anlamsal",
+      "query": "kampüste iş bulup para kazanmak",
+      "method": "hibrit",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anahtar",
+      "query": "staj başvurusu onay",
+      "method": "anahtar",
+      "p5": 0.8,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.7818048722226499
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anahtar",
+      "query": "staj başvurusu onay",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anahtar",
+      "query": "staj başvurusu onay",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anahtar",
+      "query": "staj başvurusu onay",
+      "method": "lsa",
+      "p5": 0.6,
+      "p10": 0.6,
+      "mrr": 1.0,
+      "ndcg10": 0.6691255538181726
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anahtar",
+      "query": "staj başvurusu onay",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anahtar",
+      "query": "staj başvurusu onay",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anlamsal",
+      "query": "yazın bir firmada mesleki uygulama yapacağım",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9305687780632227
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anlamsal",
+      "query": "yazın bir firmada mesleki uygulama yapacağım",
+      "method": "bm25",
+      "p5": 0.6,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.6848374495230163
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anlamsal",
+      "query": "yazın bir firmada mesleki uygulama yapacağım",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anlamsal",
+      "query": "yazın bir firmada mesleki uygulama yapacağım",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anlamsal",
+      "query": "yazın bir firmada mesleki uygulama yapacağım",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9266360779006398
+    },
+    {
+      "subtopic": "staj_basvurusu",
+      "type": "anlamsal",
+      "query": "yazın bir firmada mesleki uygulama yapacağım",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9266360779006398
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anahtar",
+      "query": "staj defteri raporu teslim",
+      "method": "anahtar",
+      "p5": 0.8,
+      "p10": 0.4,
+      "mrr": 1.0,
+      "ndcg10": 0.5637884576902256
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anahtar",
+      "query": "staj defteri raporu teslim",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anahtar",
+      "query": "staj defteri raporu teslim",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anahtar",
+      "query": "staj defteri raporu teslim",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anahtar",
+      "query": "staj defteri raporu teslim",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anahtar",
+      "query": "staj defteri raporu teslim",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anlamsal",
+      "query": "yazın yaptığım işleri anlatan dosyayı vermek",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.2,
+      "mrr": 0.125,
+      "ndcg10": 0.13568544539116628
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anlamsal",
+      "query": "yazın yaptığım işleri anlatan dosyayı vermek",
+      "method": "bm25",
+      "p5": 0.4,
+      "p10": 0.4,
+      "mrr": 0.5,
+      "ndcg10": 0.3706355185414171
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anlamsal",
+      "query": "yazın yaptığım işleri anlatan dosyayı vermek",
+      "method": "tfidf",
+      "p5": 0.4,
+      "p10": 0.5,
+      "mrr": 0.5,
+      "ndcg10": 0.4393885407921626
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anlamsal",
+      "query": "yazın yaptığım işleri anlatan dosyayı vermek",
+      "method": "lsa",
+      "p5": 0.4,
+      "p10": 0.6,
+      "mrr": 1.0,
+      "ndcg10": 0.5829393865084945
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anlamsal",
+      "query": "yazın yaptığım işleri anlatan dosyayı vermek",
+      "method": "anlamsal",
+      "p5": 0.2,
+      "p10": 0.1,
+      "mrr": 0.2,
+      "ndcg10": 0.08514311764162098
+    },
+    {
+      "subtopic": "staj_defteri",
+      "type": "anlamsal",
+      "query": "yazın yaptığım işleri anlatan dosyayı vermek",
+      "method": "hibrit",
+      "p5": 0.4,
+      "p10": 0.4,
+      "mrr": 1.0,
+      "ndcg10": 0.46270962158308354
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anahtar",
+      "query": "staj sigortası SGK girişi",
+      "method": "anahtar",
+      "p5": 0.8,
+      "p10": 0.4,
+      "mrr": 1.0,
+      "ndcg10": 0.5637884576902256
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anahtar",
+      "query": "staj sigortası SGK girişi",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anahtar",
+      "query": "staj sigortası SGK girişi",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anahtar",
+      "query": "staj sigortası SGK girişi",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anahtar",
+      "query": "staj sigortası SGK girişi",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anahtar",
+      "query": "staj sigortası SGK girişi",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anlamsal",
+      "query": "iş yerinde kaza olursa güvencem olsun",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anlamsal",
+      "query": "iş yerinde kaza olursa güvencem olsun",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anlamsal",
+      "query": "iş yerinde kaza olursa güvencem olsun",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anlamsal",
+      "query": "iş yerinde kaza olursa güvencem olsun",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anlamsal",
+      "query": "iş yerinde kaza olursa güvencem olsun",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8482378089219645
+    },
+    {
+      "subtopic": "staj_sigorta",
+      "type": "anlamsal",
+      "query": "iş yerinde kaza olursa güvencem olsun",
+      "method": "hibrit",
+      "p5": 0.0,
+      "p10": 0.1,
+      "mrr": 0.1,
+      "ndcg10": 0.06362078819895171
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anahtar",
+      "query": "transkript not döküm belgesi",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.8006937664098819
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anahtar",
+      "query": "transkript not döküm belgesi",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anahtar",
+      "query": "transkript not döküm belgesi",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anahtar",
+      "query": "transkript not döküm belgesi",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anahtar",
+      "query": "transkript not döküm belgesi",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anahtar",
+      "query": "transkript not döküm belgesi",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anlamsal",
+      "query": "bütün derslerimin puanlarını gösteren resmi kağıt",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.1,
+      "mrr": 0.14285714285714285,
+      "ndcg10": 0.07336392209936005
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anlamsal",
+      "query": "bütün derslerimin puanlarını gösteren resmi kağıt",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anlamsal",
+      "query": "bütün derslerimin puanlarını gösteren resmi kağıt",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anlamsal",
+      "query": "bütün derslerimin puanlarını gösteren resmi kağıt",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anlamsal",
+      "query": "bütün derslerimin puanlarını gösteren resmi kağıt",
+      "method": "anlamsal",
+      "p5": 0.2,
+      "p10": 0.1,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.11004588314904008
+    },
+    {
+      "subtopic": "transkript",
+      "type": "anlamsal",
+      "query": "bütün derslerimin puanlarını gösteren resmi kağıt",
+      "method": "hibrit",
+      "p5": 0.8,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.725452110735279
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anahtar",
+      "query": "öğrenci belgesi",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anahtar",
+      "query": "öğrenci belgesi",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9266360779006398
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anahtar",
+      "query": "öğrenci belgesi",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9363792118010481
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anahtar",
+      "query": "öğrenci belgesi",
+      "method": "lsa",
+      "p5": 0.4,
+      "p10": 0.3,
+      "mrr": 1.0,
+      "ndcg10": 0.42520843362602373
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anahtar",
+      "query": "öğrenci belgesi",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anahtar",
+      "query": "öğrenci belgesi",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anlamsal",
+      "query": "halen üniversitede okuduğumu ispatlamam lazım",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 0.6,
+      "mrr": 1.0,
+      "ndcg10": 0.7273298443105218
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anlamsal",
+      "query": "halen üniversitede okuduğumu ispatlamam lazım",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8572048559638626
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anlamsal",
+      "query": "halen üniversitede okuduğumu ispatlamam lazım",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8572048559638626
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anlamsal",
+      "query": "halen üniversitede okuduğumu ispatlamam lazım",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9363792118010481
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anlamsal",
+      "query": "halen üniversitede okuduğumu ispatlamam lazım",
+      "method": "anlamsal",
+      "p5": 0.8,
+      "p10": 0.6,
+      "mrr": 1.0,
+      "ndcg10": 0.7059054020403311
+    },
+    {
+      "subtopic": "ogrenci_belgesi",
+      "type": "anlamsal",
+      "query": "halen üniversitede okuduğumu ispatlamam lazım",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anahtar",
+      "query": "diploma geçici mezuniyet belgesi",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anahtar",
+      "query": "diploma geçici mezuniyet belgesi",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anahtar",
+      "query": "diploma geçici mezuniyet belgesi",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anahtar",
+      "query": "diploma geçici mezuniyet belgesi",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anahtar",
+      "query": "diploma geçici mezuniyet belgesi",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anahtar",
+      "query": "diploma geçici mezuniyet belgesi",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anlamsal",
+      "query": "okulu bitirdiğimi kanıtlayan asıl evrakı almadım",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anlamsal",
+      "query": "okulu bitirdiğimi kanıtlayan asıl evrakı almadım",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anlamsal",
+      "query": "okulu bitirdiğimi kanıtlayan asıl evrakı almadım",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anlamsal",
+      "query": "okulu bitirdiğimi kanıtlayan asıl evrakı almadım",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anlamsal",
+      "query": "okulu bitirdiğimi kanıtlayan asıl evrakı almadım",
+      "method": "anlamsal",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "diploma",
+      "type": "anlamsal",
+      "query": "okulu bitirdiğimi kanıtlayan asıl evrakı almadım",
+      "method": "hibrit",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anahtar",
+      "query": "kablosuz ağ bağlantı sorunu",
+      "method": "anahtar",
+      "p5": 0.4,
+      "p10": 0.3,
+      "mrr": 1.0,
+      "ndcg10": 0.388244052766991
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anahtar",
+      "query": "kablosuz ağ bağlantı sorunu",
+      "method": "bm25",
+      "p5": 0.4,
+      "p10": 0.3,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.25880978898961277
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anahtar",
+      "query": "kablosuz ağ bağlantı sorunu",
+      "method": "tfidf",
+      "p5": 0.4,
+      "p10": 0.6,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.4922818839877925
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anahtar",
+      "query": "kablosuz ağ bağlantı sorunu",
+      "method": "lsa",
+      "p5": 0.4,
+      "p10": 0.5,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.4163824138054737
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anahtar",
+      "query": "kablosuz ağ bağlantı sorunu",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anahtar",
+      "query": "kablosuz ağ bağlantı sorunu",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anlamsal",
+      "query": "internete giremiyorum",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anlamsal",
+      "query": "internete giremiyorum",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anlamsal",
+      "query": "internete giremiyorum",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anlamsal",
+      "query": "internete giremiyorum",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anlamsal",
+      "query": "internete giremiyorum",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8603818544462508
+    },
+    {
+      "subtopic": "kablosuz_ag",
+      "type": "anlamsal",
+      "query": "internete giremiyorum",
+      "method": "hibrit",
+      "p5": 0.2,
+      "p10": 0.4,
+      "mrr": 0.2,
+      "ndcg10": 0.3031595321740454
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anahtar",
+      "query": "e-posta şifre sıfırlama",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9305687780632227
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anahtar",
+      "query": "e-posta şifre sıfırlama",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.933745776545611
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anahtar",
+      "query": "e-posta şifre sıfırlama",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9266360779006398
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anahtar",
+      "query": "e-posta şifre sıfırlama",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9363792118010481
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anahtar",
+      "query": "e-posta şifre sıfırlama",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anahtar",
+      "query": "e-posta şifre sıfırlama",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anlamsal",
+      "query": "hesabıma erişemiyorum, parolam çalışmıyor",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9305687780632227
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anlamsal",
+      "query": "hesabıma erişemiyorum, parolam çalışmıyor",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anlamsal",
+      "query": "hesabıma erişemiyorum, parolam çalışmıyor",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anlamsal",
+      "query": "hesabıma erişemiyorum, parolam çalışmıyor",
+      "method": "lsa",
+      "p5": 0.8,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8454256604216017
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anlamsal",
+      "query": "hesabıma erişemiyorum, parolam çalışmıyor",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9305687780632227
+    },
+    {
+      "subtopic": "sifre_eposta",
+      "type": "anlamsal",
+      "query": "hesabıma erişemiyorum, parolam çalışmıyor",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.8006937664098819
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anahtar",
+      "query": "yazılım lisans kurulum",
+      "method": "anahtar",
+      "p5": 0.2,
+      "p10": 0.2,
+      "mrr": 0.2,
+      "ndcg10": 0.1635413866202963
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anahtar",
+      "query": "yazılım lisans kurulum",
+      "method": "bm25",
+      "p5": 0.2,
+      "p10": 0.2,
+      "mrr": 1.0,
+      "ndcg10": 0.28371255449703187
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anahtar",
+      "query": "yazılım lisans kurulum",
+      "method": "tfidf",
+      "p5": 0.2,
+      "p10": 0.1,
+      "mrr": 1.0,
+      "ndcg10": 0.22009176629808017
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anahtar",
+      "query": "yazılım lisans kurulum",
+      "method": "lsa",
+      "p5": 0.2,
+      "p10": 0.1,
+      "mrr": 0.5,
+      "ndcg10": 0.13886244387355454
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anahtar",
+      "query": "yazılım lisans kurulum",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9266360779006398
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anahtar",
+      "query": "yazılım lisans kurulum",
+      "method": "hibrit",
+      "p5": 0.6,
+      "p10": 0.5,
+      "mrr": 1.0,
+      "ndcg10": 0.5867945846769145
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anlamsal",
+      "query": "bilgisayarlara gerekli programlar yüklensin",
+      "method": "anahtar",
+      "p5": 0.6,
+      "p10": 0.4,
+      "mrr": 1.0,
+      "ndcg10": 0.49118023727106
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anlamsal",
+      "query": "bilgisayarlara gerekli programlar yüklensin",
+      "method": "bm25",
+      "p5": 0.4,
+      "p10": 0.5,
+      "mrr": 1.0,
+      "ndcg10": 0.5333765831998211
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anlamsal",
+      "query": "bilgisayarlara gerekli programlar yüklensin",
+      "method": "tfidf",
+      "p5": 0.4,
+      "p10": 0.6,
+      "mrr": 1.0,
+      "ndcg10": 0.6149518506608846
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anlamsal",
+      "query": "bilgisayarlara gerekli programlar yüklensin",
+      "method": "lsa",
+      "p5": 0.8,
+      "p10": 0.5,
+      "mrr": 1.0,
+      "ndcg10": 0.6421867266689009
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anlamsal",
+      "query": "bilgisayarlara gerekli programlar yüklensin",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.933745776545611
+    },
+    {
+      "subtopic": "yazilim_lisans",
+      "type": "anlamsal",
+      "query": "bilgisayarlara gerekli programlar yüklensin",
+      "method": "hibrit",
+      "p5": 0.8,
+      "p10": 0.6,
+      "mrr": 1.0,
+      "ndcg10": 0.7034066032439746
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anahtar",
+      "query": "cihaz arıza projeksiyon yazıcı",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anahtar",
+      "query": "cihaz arıza projeksiyon yazıcı",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anahtar",
+      "query": "cihaz arıza projeksiyon yazıcı",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anahtar",
+      "query": "cihaz arıza projeksiyon yazıcı",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anahtar",
+      "query": "cihaz arıza projeksiyon yazıcı",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anahtar",
+      "query": "cihaz arıza projeksiyon yazıcı",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anlamsal",
+      "query": "bozulan aletlerin tamir edilmesi",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anlamsal",
+      "query": "bozulan aletlerin tamir edilmesi",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anlamsal",
+      "query": "bozulan aletlerin tamir edilmesi",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anlamsal",
+      "query": "bozulan aletlerin tamir edilmesi",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anlamsal",
+      "query": "bozulan aletlerin tamir edilmesi",
+      "method": "anlamsal",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "donanim_ariza",
+      "type": "anlamsal",
+      "query": "bozulan aletlerin tamir edilmesi",
+      "method": "hibrit",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anahtar",
+      "query": "kurul toplantısı gündem",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 0.5,
+      "mrr": 1.0,
+      "ndcg10": 0.6489315753318465
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anahtar",
+      "query": "kurul toplantısı gündem",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anahtar",
+      "query": "kurul toplantısı gündem",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anahtar",
+      "query": "kurul toplantısı gündem",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anahtar",
+      "query": "kurul toplantısı gündem",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anahtar",
+      "query": "kurul toplantısı gündem",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anlamsal",
+      "query": "hocaların bir araya gelip konuşacağı buluşma duyurusu",
+      "method": "anahtar",
+      "p5": 0.4,
+      "p10": 0.5,
+      "mrr": 1.0,
+      "ndcg10": 0.5116508161747901
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anlamsal",
+      "query": "hocaların bir araya gelip konuşacağı buluşma duyurusu",
+      "method": "bm25",
+      "p5": 0.6,
+      "p10": 0.4,
+      "mrr": 0.5,
+      "ndcg10": 0.4131279133289226
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anlamsal",
+      "query": "hocaların bir araya gelip konuşacağı buluşma duyurusu",
+      "method": "tfidf",
+      "p5": 0.4,
+      "p10": 0.4,
+      "mrr": 0.5,
+      "ndcg10": 0.39092738420022166
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anlamsal",
+      "query": "hocaların bir araya gelip konuşacağı buluşma duyurusu",
+      "method": "lsa",
+      "p5": 0.8,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.905211635630449
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anlamsal",
+      "query": "hocaların bir araya gelip konuşacağı buluşma duyurusu",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "toplanti",
+      "type": "anlamsal",
+      "query": "hocaların bir araya gelip konuşacağı buluşma duyurusu",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anahtar",
+      "query": "personel görevlendirme komisyon",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anahtar",
+      "query": "personel görevlendirme komisyon",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anahtar",
+      "query": "personel görevlendirme komisyon",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anahtar",
+      "query": "personel görevlendirme komisyon",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anahtar",
+      "query": "personel görevlendirme komisyon",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anahtar",
+      "query": "personel görevlendirme komisyon",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anlamsal",
+      "query": "bir işi yürütmesi için çalışan atanması",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anlamsal",
+      "query": "bir işi yürütmesi için çalışan atanması",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anlamsal",
+      "query": "bir işi yürütmesi için çalışan atanması",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anlamsal",
+      "query": "bir işi yürütmesi için çalışan atanması",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anlamsal",
+      "query": "bir işi yürütmesi için çalışan atanması",
+      "method": "anlamsal",
+      "p5": 0.4,
+      "p10": 0.2,
+      "mrr": 0.5,
+      "ndcg10": 0.2489083270225946
+    },
+    {
+      "subtopic": "gorevlendirme",
+      "type": "anlamsal",
+      "query": "bir işi yürütmesi için çalışan atanması",
+      "method": "hibrit",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anahtar",
+      "query": "malzeme satın alma teklif",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 0.5,
+      "mrr": 1.0,
+      "ndcg10": 0.6489315753318465
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anahtar",
+      "query": "malzeme satın alma teklif",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.1,
+      "mrr": 0.125,
+      "ndcg10": 0.06943122193677727
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anahtar",
+      "query": "malzeme satın alma teklif",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anahtar",
+      "query": "malzeme satın alma teklif",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anahtar",
+      "query": "malzeme satın alma teklif",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anahtar",
+      "query": "malzeme satın alma teklif",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8643145546088337
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anlamsal",
+      "query": "birimin ihtiyacı olan eşyalar için harcama yapılması",
+      "method": "anahtar",
+      "p5": 0.4,
+      "p10": 0.2,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.19518900079066107
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anlamsal",
+      "query": "birimin ihtiyacı olan eşyalar için harcama yapılması",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.1,
+      "mrr": 0.125,
+      "ndcg10": 0.06943122193677727
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anlamsal",
+      "query": "birimin ihtiyacı olan eşyalar için harcama yapılması",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.1,
+      "mrr": 0.16666666666666666,
+      "ndcg10": 0.07839826897867533
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anlamsal",
+      "query": "birimin ihtiyacı olan eşyalar için harcama yapılması",
+      "method": "lsa",
+      "p5": 0.2,
+      "p10": 0.1,
+      "mrr": 0.5,
+      "ndcg10": 0.13886244387355454
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anlamsal",
+      "query": "birimin ihtiyacı olan eşyalar için harcama yapılması",
+      "method": "anlamsal",
+      "p5": 0.2,
+      "p10": 0.3,
+      "mrr": 1.0,
+      "ndcg10": 0.36211082347570717
+    },
+    {
+      "subtopic": "satinalma",
+      "type": "anlamsal",
+      "query": "birimin ihtiyacı olan eşyalar için harcama yapılması",
+      "method": "hibrit",
+      "p5": 0.8,
+      "p10": 0.6,
+      "mrr": 1.0,
+      "ndcg10": 0.643121141594021
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anahtar",
+      "query": "mimari veritabanı API tasarımı",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 0.7,
+      "mrr": 1.0,
+      "ndcg10": 0.7967610662472991
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anahtar",
+      "query": "mimari veritabanı API tasarımı",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anahtar",
+      "query": "mimari veritabanı API tasarımı",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anahtar",
+      "query": "mimari veritabanı API tasarımı",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anahtar",
+      "query": "mimari veritabanı API tasarımı",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.933745776545611
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anahtar",
+      "query": "mimari veritabanı API tasarımı",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anlamsal",
+      "query": "uygulamanın iç yapısının nasıl kurgulandığı",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anlamsal",
+      "query": "uygulamanın iç yapısının nasıl kurgulandığı",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anlamsal",
+      "query": "uygulamanın iç yapısının nasıl kurgulandığı",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anlamsal",
+      "query": "uygulamanın iç yapısının nasıl kurgulandığı",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anlamsal",
+      "query": "uygulamanın iç yapısının nasıl kurgulandığı",
+      "method": "anlamsal",
+      "p5": 0.2,
+      "p10": 0.1,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.11004588314904008
+    },
+    {
+      "subtopic": "yazilim_tasarim",
+      "type": "anlamsal",
+      "query": "uygulamanın iç yapısının nasıl kurgulandığı",
+      "method": "hibrit",
+      "p5": 0.2,
+      "p10": 0.2,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.1736666713479918
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anahtar",
+      "query": "test sonuçları hata raporu",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anahtar",
+      "query": "test sonuçları hata raporu",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.9305687780632227
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anahtar",
+      "query": "test sonuçları hata raporu",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anahtar",
+      "query": "test sonuçları hata raporu",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anahtar",
+      "query": "test sonuçları hata raporu",
+      "method": "anlamsal",
+      "p5": 0.6,
+      "p10": 0.7,
+      "mrr": 0.3333333333333333,
+      "ndcg10": 0.5716145678915879
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anahtar",
+      "query": "test sonuçları hata raporu",
+      "method": "hibrit",
+      "p5": 0.8,
+      "p10": 0.8,
+      "mrr": 1.0,
+      "ndcg10": 0.8205228949141826
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anlamsal",
+      "query": "programın doğru çalışıp çalışmadığının denetlenmesi",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anlamsal",
+      "query": "programın doğru çalışıp çalışmadığının denetlenmesi",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anlamsal",
+      "query": "programın doğru çalışıp çalışmadığının denetlenmesi",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anlamsal",
+      "query": "programın doğru çalışıp çalışmadığının denetlenmesi",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anlamsal",
+      "query": "programın doğru çalışıp çalışmadığının denetlenmesi",
+      "method": "anlamsal",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "test_raporu",
+      "type": "anlamsal",
+      "query": "programın doğru çalışıp çalışmadığının denetlenmesi",
+      "method": "hibrit",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anahtar",
+      "query": "mikrodenetleyici sensör devre",
+      "method": "anahtar",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anahtar",
+      "query": "mikrodenetleyici sensör devre",
+      "method": "bm25",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anahtar",
+      "query": "mikrodenetleyici sensör devre",
+      "method": "tfidf",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anahtar",
+      "query": "mikrodenetleyici sensör devre",
+      "method": "lsa",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anahtar",
+      "query": "mikrodenetleyici sensör devre",
+      "method": "anlamsal",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anahtar",
+      "query": "mikrodenetleyici sensör devre",
+      "method": "hibrit",
+      "p5": 1.0,
+      "p10": 1.0,
+      "mrr": 1.0,
+      "ndcg10": 1.0
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anlamsal",
+      "query": "elektronik kart ile ortam ölçümü yapan cihaz",
+      "method": "anahtar",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anlamsal",
+      "query": "elektronik kart ile ortam ölçümü yapan cihaz",
+      "method": "bm25",
+      "p5": 0.0,
+      "p10": 0.1,
+      "mrr": 0.14285714285714285,
+      "ndcg10": 0.07336392209936005
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anlamsal",
+      "query": "elektronik kart ile ortam ölçümü yapan cihaz",
+      "method": "tfidf",
+      "p5": 0.0,
+      "p10": 0.0,
+      "mrr": 0.0,
+      "ndcg10": 0.0
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anlamsal",
+      "query": "elektronik kart ile ortam ölçümü yapan cihaz",
+      "method": "lsa",
+      "p5": 0.0,
+      "p10": 0.1,
+      "mrr": 0.125,
+      "ndcg10": 0.06943122193677727
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anlamsal",
+      "query": "elektronik kart ile ortam ölçümü yapan cihaz",
+      "method": "anlamsal",
+      "p5": 0.8,
+      "p10": 0.9,
+      "mrr": 1.0,
+      "ndcg10": 0.905211635630449
+    },
+    {
+      "subtopic": "gomulu_sistem",
+      "type": "anlamsal",
+      "query": "elektronik kart ile ortam ölçümü yapan cihaz",
+      "method": "hibrit",
+      "p5": 0.6,
+      "p10": 0.5,
+      "mrr": 0.5,
+      "ndcg10": 0.48331483694589444
+    }
+  ]
+}

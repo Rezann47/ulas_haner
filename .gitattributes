@@ -1,0 +1,9 @@
+* text=auto
+*.bat    text eol=crlf
+*.sh     text eol=lf
+Dockerfile text eol=lf
+*.joblib binary
+*.png    binary
+*.pdf    binary
+*.docx   binary
+*.pptx   binary

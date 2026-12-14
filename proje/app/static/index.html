@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akıllı Belge Sınıflandırma ve Arama</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Akıllı Belge Sınıflandırma ve Arama</h1>
+  <nav>
+    <button data-tab="yukle" class="active">Belge Yükle</button>
+    <button data-tab="ara">Ara</button>
+    <button data-tab="belgeler">Belgeler</button>
+    <button data-tab="raporlar">Raporlar</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ------------------------------------------------------------ YÜKLE -->
+  <section id="yukle" class="tab active">
+    <div class="card">
+      <h2>Yeni belge</h2>
+      <p class="muted">TXT, PDF veya DOCX dosyası seçin ya da metni yapıştırın. Kişisel veriler kaydedilmeden önce maskelenir.</p>
+      <input type="file" id="file" accept=".txt,.pdf,.docx">
+      <textarea id="text" rows="8" placeholder="…veya belge metnini buraya yapıştırın"></textarea>
+      <button id="analyze" class="primary">İncele ve kategori öner</button>
+    </div>
+
+    <div class="card hidden" id="preview">
+      <h2>Öneri</h2>
+      <div id="prediction"></div>
+      <label>Başlık <input type="text" id="title" maxlength="200"></label>
+      <label>Kategori <select id="category"></select></label>
+      <p id="masked" class="muted"></p>
+      <details><summary>Kaydedilecek metin</summary><pre id="content"></pre></details>
+      <button id="save" class="primary">Belgeyi kaydet</button>
+    </div>
+  </section>
+
+  <!-- ------------------------------------------------------------ ARA -->
+  <section id="ara" class="tab">
+    <form class="card" id="searchForm">
+      <div class="row">
+        <input type="search" id="q" placeholder="Örn: hasta olduğum için sınava giremedim" minlength="2" required>
+        <select id="method">
+          <option value="hibrit">Hibrit (BM25 + anlamsal)</option>
+          <option value="anlamsal">Anlamsal (e5)</option>
+          <option value="anahtar">Anahtar kelime (PostgreSQL)</option>
+          <option value="bm25">BM25</option>
+          <option value="tfidf">TF-IDF</option>
+          <option value="lsa">LSA</option>
+        </select>
+        <select id="filter"><option value="">Tüm kategoriler</option></select>
+        <button class="primary">Ara</button>
+        <button type="button" id="compare">Yöntemleri karşılaştır</button>
+      </div>
+    </form>
+    <p id="searchInfo" class="muted"></p>
+    <div id="results"></div>
+  </section>
+
+  <!-- ------------------------------------------------------------ BELGELER -->
+  <section id="belgeler" class="tab">
+    <div class="card">
+      <div class="row">
+        <select id="docCategory"><option value="">Tüm kategoriler</option></select>
+        <select id="docSource">
+          <option value="">Tüm kaynaklar</option>
+          <option value="yukleme">Yüklediklerim</option>
+          <option value="ornek">Örnek veri</option>
+        </select>
+      </div>
+      <div class="scroll">
+        <table>
+          <thead><tr><th>No</th><th>Başlık</th><th>Kategori</th><th>Güven</th><th>Onay</th><th></th></tr></thead>
+          <tbody id="docRows"></tbody>
+        </table>
+      </div>
+      <div class="row pager">
+        <button id="prev">Önceki</button><span id="pageInfo"></span><button id="next">Sonraki</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ------------------------------------------------------------ RAPORLAR -->
+  <section id="raporlar" class="tab">
+    <div class="row actions">
+      <a class="button" href="/api/reports/report.pdf">PDF rapor indir</a>
+      <a class="button" href="/api/reports/documents.csv">CSV indir</a>
+      <button id="retrain">Onaylı belgelerle yeniden eğit</button>
+    </div>
+    <div class="stats" id="stats"></div>
+    <div class="card"><h2>Kategori dağılımı</h2><div id="categoryBars"></div></div>
+    <div class="card"><h2>Sınıflandırma başarımı</h2><p id="modelInfo" class="muted"></p><div class="scroll" id="modelTable"></div></div>
+    <div class="card"><h2>Arama: başarı ve hız</h2><p class="muted" id="searchEvalInfo"></p><div class="scroll" id="searchTable"></div></div>
+    <div class="card"><h2>Kullanım kayıtları</h2><div class="scroll" id="logTable"></div></div>
+    <div class="card charts">
+      <h2>Grafikler</h2>
+      <img src="/grafikler/model_karsilastirma.png" alt="Model karşılaştırma grafiği">
+      <img src="/grafikler/karisiklik_matrisi.png" alt="Karışıklık matrisi">
+      <img src="/grafikler/arama_basari.png" alt="Arama başarı grafiği">
+      <img src="/grafikler/arama_hiz.png" alt="Arama hız grafiği">
+    </div>
+  </section>
+</main>
+
+<dialog id="docDialog">
+  <h2 id="dlgTitle"></h2>
+  <p class="muted" id="dlgMeta"></p>
+  <pre id="dlgContent"></pre>
+  <div class="row">
+    <select id="dlgCategory"></select>
+    <button id="dlgSave" class="primary">Kategoriyi onayla</button>
+    <button id="dlgDelete" class="danger">Sil</button>
+    <button id="dlgClose">Kapat</button>
+  </div>
+</dialog>
+
+<div id="toast" role="status"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

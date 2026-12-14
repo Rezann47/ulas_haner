@@ -1,0 +1,91 @@
+text,category,subtopic
+"Hocam merhaba, ara sınavdan 35 almışım ama ben kağıtta en az 70'lik şey yazdığımı biliyorum. Bir daha bakmanız mümkün mü?",not_itirazi,sinav_notu
+"Bütünleme kağıdımın dördüncü sorusuna puan verilmediğini düşünüyorum, çözümüm doğru sonuca ulaşıyor. Tekrar kontrol edilmesini istiyorum.",not_itirazi,sinav_notu
+"Açıklanan sonuç ile optik formda işaretlediklerim arasında ciddi fark var, kaydırma yapılmış olabilir.",not_itirazi,sinav_notu
+"Dönem boyunca emek verdiğimiz tasarım çalışmasına 40 verilmesini anlayamadım, hangi kriterden puan kırıldığını öğrenmek istiyorum.",not_itirazi,odev_proje_notu
+"Üçüncü ödevimi zamanında gönderdim, gönderim saati ekran görüntüsünde belli. Buna rağmen listede boş görünüyor ve ortalamam düşüyor.",not_itirazi,odev_proje_notu
+"Sözlü sunumdan hiç puan almamış gibiyim, oysa sunumu ben yaptım ve soruları yanıtladım.",not_itirazi,odev_proje_notu
+"Geçtiğimi sanıyordum fakat karneme FD düşmüş. Vizem 60 finalim 65 olduğuna göre bir yanlışlık olmalı.",not_itirazi,harf_notu
+"Derslerin neredeyse hepsine geldim ama sistemde devamsızlıktan kaldı yazıyor, imza listelerine bakılabilir mi?",not_itirazi,harf_notu
+"Çan eğrisi uygulandıktan sonra notum aşağı indi, hesaplamada bir hata olduğu kanısındayım ve itiraz ediyorum.",not_itirazi,harf_notu
+"Ortalamaya katılması gereken quiz sonucum dikkate alınmamış, bu yüzden bir alt harfte kaldım.",not_itirazi,harf_notu
+"Geçen salı apandisit ameliyatı oldum, o gün yapılan ara sınava gelemedim. Epikriz raporum ektedir, bana başka bir gün sınav yapılabilir mi?",mazeret_sinavi,saglik_raporu
+"Sınav sabahı şiddetli migren krizi geçirdim ve hastaneye kaldırıldım. Doktor iki gün dinlenme yazdı.",mazeret_sinavi,saglik_raporu
+"Covid testim pozitif çıktığı için finale gelemedim, telafi hakkı istiyorum.",mazeret_sinavi,saglik_raporu
+"Ayağım kırıldığından sınav salonuna ulaşamadım, raporumu teslim ediyorum.",mazeret_sinavi,saglik_raporu
+"Babaannemi kaybettik, cenaze için Erzurum'a gitmek zorundaydım. Kaçırdığım sınavı sonradan vermek istiyorum.",mazeret_sinavi,vefat_ailevi
+"Kardeşim trafik kazası geçirince gece boyunca hastanede bekledim, sabahki sınava yetişemedim.",mazeret_sinavi,vefat_ailevi
+"Köyümüzdeki sel yüzünden yollar kapandı ve sınav günü şehre dönemedim.",mazeret_sinavi,vefat_ailevi
+"Pazartesi saat onda iki sınavım birden var, birine giremeyeceğim. Ne yapmam gerekiyor?",mazeret_sinavi,sinav_cakismasi
+"Satranç turnuvasında okulumuzu temsil edeceğim hafta finallere denk geliyor, sonradan sınava alınmayı talep ediyorum.",mazeret_sinavi,sinav_cakismasi
+"Mahkemede tanık olarak ifade vermem gerektiği için ara sınav saatinde adliyedeydim, ek sınav rica ederim.",mazeret_sinavi,sinav_cakismasi
+"Seçmeli dersin kontenjanı bir dakikada bitti, mezun olabilmem için o krediyi almam lazım.",ders_kayit,ders_ekle_birak
+"Kayıt ekranı sürekli hata verdiğinden üç dersi ekleyemedim, süre de doldu.",ders_kayit,ders_ekle_birak
+"Aldığım bir dersi bırakıp yerine başkasını seçmek istiyorum, ekle sil tarihleri içinde yetişemedim.",ders_kayit,ders_ekle_birak
+"Bu yıl okula devam edemeyeceğim, iznli sayılıp seneye kaldığım yerden başlamak istiyorum.",ders_kayit,kayit_dondurma
+"Psikolojik tedavi gördüğüm süre boyunca eğitimime ara vermem doktorum tarafından önerildi.",ders_kayit,kayit_dondurma
+"Altı aylığına yurt dışında aile işlerimle ilgilenmem gerekiyor, o yarıyıl kaydım askıya alınsın.",ders_kayit,kayit_dondurma
+"Eski okulumda Calculus dersini AA ile geçtim, burada tekrar almak istemiyorum, saydırabilir miyim?",ders_kayit,ders_muafiyeti
+"Yatay geçişle geldim, intibakım yapılırken iki dersim kredilendirilmemiş.",ders_kayit,ders_muafiyeti
+"İngilizce yeterlik belgem var, hazırlık ve yabancı dil derslerinden muafiyet istiyorum.",ders_kayit,ders_muafiyeti
+"Seçmeli ve zorunlu derslerimin saatleri birbirine girdiği için diğer şubeye geçmek istiyorum.",ders_kayit,ders_ekle_birak
+"Annem çalışmıyor, babam emekli maaşıyla üç çocuk okutuyor. Üniversitenin maddi desteğinden yararlanmak istiyorum.",burs_harc,burs_basvurusu
+"Bölümü birincilikle götürüyorum, başarılı öğrencilere verilen aylık destek için ne yapmalıyım?",burs_harc,burs_basvurusu
+"Deprem bölgesinden geliyorum ve ailemin geliri kesildi, burs verilmesini arz ederim.",burs_harc,burs_basvurusu
+"Harç parasını hem internetten hem gişeden ödemişim, birini geri alabilir miyim?",burs_harc,harc_iadesi
+"Birinci öğretim olduğum halde hesabıma ikinci öğretim ücreti yansıtılmış.",burs_harc,harc_iadesi
+"Kaydımı sildirdim, peşin ödediğim katkı payının iadesini istiyorum.",burs_harc,harc_iadesi
+"Ücreti yatırdım ama sistem hala borçlu gösteriyor, dekont ektedir.",burs_harc,harc_iadesi
+"Boş saatlerimde kütüphanede raf düzeni işinde çalışıp cep harçlığı kazanmak istiyorum.",burs_harc,kismi_zamanli
+"Yemekhane kartıma ücretsiz öğün tanımlanması için başvuruyorum.",burs_harc,kismi_zamanli
+"Geçen ayki çalışma puantajım eksik girilmiş, alacağım yatmadı.",burs_harc,kismi_zamanli
+"Bir yazılım şirketi beni yazın işe stajyer olarak alacak, okulun onay vermesi gerekiyor.",staj,staj_basvurusu
+"Otuz iş günlük zorunlu uygulamamı belediyede yapmak istiyorum, kabul formu ektedir.",staj,staj_basvurusu
+"Fabrika benden okuldan alınmış zorunlu staj yazısı istiyor.",staj,staj_basvurusu
+"Yazın yaptığım çalışmanın günlük raporlarını ciltletip teslim etmek istiyorum, son tarih geçti mi?",staj,staj_defteri
+"Komisyon defterimi yetersiz bulmuş, düzeltip tekrar verebilir miyim?",staj,staj_defteri
+"Kurum amirinin doldurduğu sicil fişini ve raporumu bölüme getirdim.",staj,staj_defteri
+"Şirket, iş güvenliği için sigorta girişim yapılmadan işe başlatmayacağını söyledi.",staj,staj_sigorta
+"SGK bildirimim yanlış tarihle yapılmış, uygulamam iki hafta sonra başlıyor.",staj,staj_sigorta
+"Anne babamdan sağlık güvencem yok, staj döneminde kaza olursa ne olacak, prim yatırılacak mı?",staj,staj_sigorta
+"Stajımı başka bir firmaya aldım, yeni yer için onay ve başvuru formu gerekiyor.",staj,staj_basvurusu
+"Yurt dışı yüksek lisans için mühürlü not dökümüme ihtiyacım var.",belge_talebi,transkript
+"Aldığım derslerin ve GANO'mun yer aldığı İngilizce resmi çizelgeyi istiyorum.",belge_talebi,transkript
+"İşveren ortalamamı gösteren imzalı kağıt istedi, nereden alabilirim?",belge_talebi,transkript
+"Askerliğimi ertelemek için hâlâ okuduğumu gösteren yazıya ihtiyacım var.",belge_talebi,ogrenci_belgesi
+"Ablamın iş yeri aile yardımı için öğrencilik belgemi istiyor.",belge_talebi,ogrenci_belgesi
+"Pasaport harcından muaf olmak için kayıtlı olduğuma dair resmi yazı rica ederim.",belge_talebi,ogrenci_belgesi
+"Haziranda mezun oldum, diplomam hazır mı, vekaletle teslim alınabiliyor mu?",belge_talebi,diploma
+"Diplomam yandı, yenisini çıkarmak için başvuruyorum.",belge_talebi,diploma
+"Asıl diploma basılana kadar işe girişte kullanacağım mezuniyet yazısı lazım.",belge_talebi,diploma
+"Nüfusta adım değişti, mezuniyet belgemdeki bilgilerin güncellenip yeniden basılmasını istiyorum.",belge_talebi,diploma
+"Dün akşamdan beri yurttaki internet yok, telefonum da eduroama bağlanmıyor.",bilgi_islem,kablosuz_ag
+"Evden kütüphane veri tabanlarına girmek için VPN kurdum ama bağlantı zaman aşımına uğruyor.",bilgi_islem,kablosuz_ag
+"Okul mailimin parolası kabul edilmiyor, yenileme kodu da telefonuma düşmüyor.",bilgi_islem,sifre_eposta
+"Obs ekranına defalarca yanlış girince hesabım bloke oldu.",bilgi_islem,sifre_eposta
+"Posta kutum sürekli spam gönderiyor, sanırım hesabım ele geçirilmiş.",bilgi_islem,sifre_eposta
+"Simülasyon dersi için programın kampüs anahtarı gerekiyor, deneme süresi bitti.",bilgi_islem,yazilim_lisans
+"Laboratuvar makinelerine Python ve Visual Studio yüklenmesini istiyoruz.",bilgi_islem,yazilim_lisans
+"Sınıftaki projektör açılıp kapanıyor, ders işleyemiyoruz.",bilgi_islem,donanim_ariza
+"Odamdaki yazıcı toner taktığım halde boş sayfa basıyor.",bilgi_islem,donanim_ariza
+"Bilgisayarım düğmeye basınca hiç tepki vermiyor, güç kaynağı yanmış olabilir.",bilgi_islem,donanim_ariza
+"15 Ocak Perşembe günü saat 10.00'da yapılacak kurul toplantısına tüm anabilim dalı başkanları davetlidir.",idari_yazisma,toplanti
+"Stratejik plan çalışma grubunun ilk oturumunda alınan kararlar ekte bilgilerinize sunulmuştur.",idari_yazisma,toplanti
+"Birim amirlerinin haftalık koordinasyon görüşmesi cuma gününe ertelenmiştir.",idari_yazisma,toplanti
+"Bahar yarıyılı yemin töreninde sunuculuk yapmak üzere personelimizden iki kişinin görevlendirilmesi uygun görülmüştür.",idari_yazisma,gorevlendirme
+"Ankara'daki çalıştaya katılacak akademisyenin yolluk ve gündeliği bölüm bütçesinden karşılanacaktır.",idari_yazisma,gorevlendirme
+"Jüri üyeliği için ilgili fakülteden bir profesörün isminin bildirilmesini rica ederiz.",idari_yazisma,gorevlendirme
+"Birimimizde kullanılmak üzere on adet dolap ve iki klima temini için olur verilmesini arz ederim.",idari_yazisma,satinalma
+"Gelecek yılın yatırım bütçesine esas olacak cihaz taleplerinizi 30 Kasım'a kadar iletiniz.",idari_yazisma,satinalma
+"Doğrudan temin usulüyle alınacak temizlik malzemelerine ait teklif mektupları ektedir.",idari_yazisma,satinalma
+"Arşiv yönetmeliği gereği saklama süresi dolan evrakın imha listesi komisyon onayına sunulmuştur.",idari_yazisma,toplanti
+"Uygulama istemci tarafında tek sayfa olarak çalışır; sunucuya yapılan çağrılar jeton tabanlı oturumla yetkilendirilir.",teknik_dokuman,yazilim_tasarim
+"Belge yükleme uç noktası çok parçalı form verisi kabul eder, başarılı işlemde 201 döndürür.",teknik_dokuman,yazilim_tasarim
+"Tablolar arasındaki ilişkiler varlık bağıntı diyagramında gösterilmiş, yabancı anahtar kısıtları tanımlanmıştır.",teknik_dokuman,yazilim_tasarim
+"Pytest ile yazılan 120 senaryonun tamamı başarılı olmuş, satır kapsaması yüzde 87 olarak ölçülmüştür.",teknik_dokuman,test_raporu
+"Karışıklık matrisi incelendiğinde modelin en çok iki sınıfı birbirine karıştırdığı görülmektedir.",teknik_dokuman,test_raporu
+"Stres altında bellek tüketimi doğrusal artmış, bin istekten sonra zaman aşımı hataları başlamıştır.",teknik_dokuman,test_raporu
+"Nem sensörü analog çıkış verir; ADC okuması on örnek ortalaması alınarak gürültüden arındırılır.",teknik_dokuman,gomulu_sistem
+"Kart üzerindeki röle, mikrodenetleyicinin çıkış pinine transistör üzerinden bağlanmıştır.",teknik_dokuman,gomulu_sistem
+"Cihaz derin uyku modundayken 12 mikroamper çekmekte, kesme sinyaliyle uyanmaktadır.",teknik_dokuman,gomulu_sistem
+"LoRa modülü ile iki düğüm arasında açık alanda bir kilometreye kadar paket iletimi sağlanmıştır.",teknik_dokuman,gomulu_sistem
